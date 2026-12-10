@@ -1,0 +1,58 @@
+const produtos = [
+  {
+    id: 1,
+    nome: 'Fone Bluetooth',
+    descricao: 'Fone sem fio com microfone embutido e autonomia de até 20 horas.',
+    preco: 'R$ 149,90',
+    parcelamento: '3x de R$ 49,97',
+    imagem: '/produtos/fone.webp',
+    selo: '🎧 Modo avião na aula',
+  },
+  {
+    id: 2,
+    nome: 'Mouse Gamer Strike RGB',
+    descricao: 'Mouse com sensor óptico, iluminação RGB e 6 botões programáveis.',
+    preco: 'R$ 129,90',
+    parcelamento: '2x de R$ 64,95',
+    imagem: '/produtos/mouse.jpg',
+    selo: '🐭 Clica muito!',
+  },
+  {
+    id: 3,
+    nome: 'Teclado Mecânico Orion',
+    descricao: 'Teclado mecânico com iluminação LED e estrutura reforçada.',
+    preco: 'R$ 289,90',
+    parcelamento: '5x de R$ 57,98',
+    imagem: '/produtos/teclado.webp',
+    selo: '⌨️ Faz barulho',
+  },
+  {
+    id: 4,
+    nome: 'Monitor Vision 24" Full HD',
+    descricao: 'Monitor de 24 polegadas, resolução Full HD e taxa de 75 Hz.',
+    preco: 'R$ 899,90',
+    parcelamento: '10x de R$ 89,99',
+    imagem: '/produtos/monitor.webp',
+    selo: '🖥️ Vê até o ponto e vírgula',
+  },
+  {
+    id: 5,
+    nome: 'Webcam Connect HD',
+    descricao: 'Webcam com resolução HD, microfone integrado e ajuste automático de luz.',
+    preco: 'R$ 179,90',
+    parcelamento: '3x de R$ 59,97',
+    imagem: '/produtos/webcam.webp',
+    selo: '📸 Sorria!',
+  },
+  {
+    id: 6,
+    nome: 'Caixa de Som Beat Mini',
+    descricao: 'Caixa de som portátil com Bluetooth, bateria recarregável e graves reforçados.',
+    preco: 'R$ 199,90',
+    parcelamento: '4x de R$ 49,98',
+    imagem: '/produtos/caixa-de-som.webp',
+    selo: '🔊 Som na caixa',
+  },
+]
+
+export default produtos
